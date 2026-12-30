@@ -9,10 +9,6 @@
 * **Instructor:** Prof. Uzair Anees
 * **University:** The University of Mirpurkhas (UMPK)
 * **GitHub:** [@thezahaadansari10-hub](https://github.com/thezahaadansari10-hub)
-* **Course:** ITE-624 Introduction to Data Science
-* **Instructor:** Prof. Uzair Anees
-* **University:** The University of Mirpurkhas (UMPK)
-* **GitHub:** [@thezahaadansari10-hub](https://github.com/thezahaadansari10-hub)
 
 ## About
 Exploratory Data Analysis (EDA) and visualization of the Kaggle **`ODI Cricket Data.csv`** dataset using Python (`pandas`, `matplotlib`, and `seaborn`).
