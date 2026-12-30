@@ -1,7 +1,14 @@
 # ITE-624 Data Science — ODI Cricket Analysis Project
 
-* **Student Name:** Muhammad Zahad Ansari
-* **Roll No:** 2K24/IT/28
+*## Group Members
+* **Muhammad Zahad Ansari** — `2K24/IT/28`
+* **Hamaz** — `2K24/IT/13`
+* **Jawad** — `2K24/IT/17`
+
+* **Course:** ITE-624 Introduction to Data Science
+* **Instructor:** Prof. Uzair Anees
+* **University:** The University of Mirpurkhas (UMPK)
+* **GitHub:** [@thezahaadansari10-hub](https://github.com/thezahaadansari10-hub)
 * **Course:** ITE-624 Introduction to Data Science
 * **Instructor:** Prof. Uzair Anees
 * **University:** The University of Mirpurkhas (UMPK)
